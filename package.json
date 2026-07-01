@@ -1,0 +1,24 @@
+{
+  "name": "sir-epidemiology",
+  "version": "1.0.3",
+  "author": "Priya Kulkarni",
+  "description": "Deterministic SIR/SIRS compartmental epidemic model integrated with a fixed-step Runge-Kutta solver.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./solver": "./src/solver.js"
+  },
+  "keywords": [
+    "epidemiology",
+    "sir",
+    "compartmental-model",
+    "ode",
+    "runge-kutta",
+    "r0"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
